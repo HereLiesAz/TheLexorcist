@@ -1,5 +1,8 @@
 package com.hereliesaz.lexorcist
 
+import com.hereliesaz.aznavrail.updates.AzUpdateChecker
+import com.hereliesaz.aznavrail.updates.play.AzPlayUpdates
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -75,6 +78,8 @@ class MainActivity : ComponentActivity() {
         // This allows drawing behind status and navigation bars.
         WindowCompat.setDecorFitsSystemWindows(window, false)
         super.onCreate(savedInstanceState)
+        // Nonblocking update discovery follows this APK's installation channel.
+        AzUpdateChecker.check(this, "HereLiesAz/TheLexorcist", playSource = AzPlayUpdates)
 
         // Cache the current language to check for changes later.
         currentLanguage = settingsManager.getLanguage()
