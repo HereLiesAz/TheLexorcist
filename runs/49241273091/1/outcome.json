@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/TheLexorcist",
+  "repository_id": "1044343870",
+  "workflow_path": ".github/workflows/android-play-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49241273091",
+  "attempt": "1",
+  "created_at": "2026-12-14T08:08:14Z",
+  "conclusion": "failure",
+  "target_sha": "55c6e6847cb5ffcd2c38194ffc4477191dbb64c4",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 134306,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 134306,
+        "sha": "738a997811fe1f594c977b595af1d83b411d1143"
+      }
+    ]
+  }
+}
