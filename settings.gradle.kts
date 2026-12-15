@@ -26,7 +26,12 @@ dependencyResolutionManagement {
         mavenCentral()
         maven("https://jitpack.io")
         maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
-        maven("https://pkgs.dev.azure.com/MicrosoftDeviceSDK/DuoSDK-Public/_packaging/Duo-SDK-Feed/maven/v1")
+        // MSAL's display-mask dependency belongs to the existing Duo SDK feed.
+        // Do not let an unrelated retired Compose repository block its resolution.
+        exclusiveContent {
+            forRepository { maven("https://pkgs.dev.azure.com/MicrosoftDeviceSDK/DuoSDK-Public/_packaging/Duo-SDK-Feed/maven/v1") }
+            filter { includeModule("com.microsoft.device.display", "display-mask") }
+        }
     }
 }
 
