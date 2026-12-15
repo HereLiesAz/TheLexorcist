@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/TheLexorcist",
+  "repository_id": "1044343870",
+  "workflow_path": ".github/workflows/android-github-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49469757658",
+  "attempt": "1",
+  "created_at": "2026-12-15T05:17:10Z",
+  "conclusion": "failure",
+  "target_sha": "6dfc9233444e895a0782569eda993dc7f47d5d3f",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 107630,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 107630,
+        "sha": "0a01521664f5bfe2651e4810f5560fa848e3ca96"
+      }
+    ]
+  }
+}
